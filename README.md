@@ -4,6 +4,7 @@ This fork ports the shared Falcon-H1 Tiny 90M inference code to the original
 Nintendo 3DS/2DS ARM11. It builds as a Homebrew Launcher app (`.3dsx`) and does
 not use New 3DS features or touch input. Inference is CPU-only; generation can
 take a long time.
+[LLMPSP](https://github.com/thatblend/LLMPSP)
 
 ## Install
 
