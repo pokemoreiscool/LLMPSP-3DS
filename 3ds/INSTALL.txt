@@ -1,0 +1,32 @@
+LLMPSP for old Nintendo 3DS / 2DS - SD card setup
+
+1. Extract this ZIP at the root of your 3DS SD card.
+   The Homebrew Launcher app will be installed as:
+     /3ds/llmpsp.3dsx
+
+2. The model is NOT included in this ZIP. Obtain the PSP-format FHQ4 v3
+   model.fhq4 separately, then copy it to:
+     /3ds/llmpsp/model.fhq4
+   Create the /3ds/llmpsp/ folder if it does not exist. The tokenizer is
+   embedded in model.fhq4; no separate tokenizer file is needed.
+
+3. Open the Homebrew Launcher and select LLMPSP.
+   Up/Down selects a preset or custom prompt. Before typing a custom prompt,
+   choose the stock 3DS software keyboard or custom on-screen keyboard. If the
+   custom keyboard display has visual artifacts, use the stock keyboard.
+   During generation B cancels and START exits.
+   Menus, prompt preview, status, errors, and generated output use the top
+   screen. The bottom screen is blank except while the custom keyboard is
+   open. No touch input is used. Old-3DS inference is CPU-only and may take a
+   long time; progress and elapsed time are shown while it runs.
+
+The app creates these files on the SD card:
+  /3ds/llmpsp/llmpsp_log.txt
+  /3ds/llmpsp/llmpsp_output.txt
+
+The standalone llmpsp.smdh is included for convenience. Its icon and metadata
+are already embedded in llmpsp.3dsx; it does not need to be copied separately.
+
+The model file is excluded because it is not present in the source repository
+and is separately licensed. Old 3DS/2DS memory and speed are limited; see the
+project README for estimates and known limitations.

@@ -49,3 +49,5 @@ Falcon LLM License; review its terms before obtaining or redistributing
 `model.fhq4` or anything derived from it. This project is not affiliated with
 or endorsed by TII. The project code is MIT licensed; see [`LICENSE`](LICENSE).
 
+The PSP-oriented upstream project documentation is preserved in
+[`README-PSP.md`](README-PSP.md).
